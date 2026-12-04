@@ -33,4 +33,10 @@ und `http://localhost:8823` aufrufen.
 
 ## Technik
 
-HTML5 Canvas, Vanilla JavaScript, Web Audio API. Schriften: Press Start 2P und Chakra Petch (Google Fonts).
+HTML5 Canvas, Vanilla JavaScript, Web Audio API. Schriften: Press Start 2P und Chakra Petch (Google Fonts, SIL Open Font License).
+
+## Lizenz
+
+Copyright (C) 2026 Michael Arthen
+
+Brick Nova ist freie Software: Du kannst sie unter den Bedingungen der GNU General Public License, Version 3, weitergeben und/oder verändern. Den vollständigen Text findest du in [LICENSE](LICENSE).
